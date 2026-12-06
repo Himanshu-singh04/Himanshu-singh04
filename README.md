@@ -50,10 +50,13 @@ I enjoy building useful tools, contributing to open source and collaborating on 
 </p>
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Himanshu-singh04&show_icons=true&hide_border=true&theme=github_dark&hide_rank=true&show=reviews,prs_merged&include_all_commits=true" alt="GitHub statistics: stars, commits, pull requests, issues and reviews" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Himanshu-singh04&layout=compact&hide_border=true&theme=github_dark&langs_count=8" alt="Languages across public repositories" />
+<a href="https://github.com/search?q=is%3Apr%20author%3AHimanshu-singh04&type=pullrequests"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dis%253Apr%2520author%253AHimanshu-singh04&query=%24.total_count&label=PRs%20raised&style=for-the-badge&color=38bdf8&labelColor=0d1117" alt="PRs raised" /></a>
+<a href="https://github.com/search?q=is%3Apr%20author%3AHimanshu-singh04%20is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dis%253Apr%2520author%253AHimanshu-singh04%2520is%253Amerged&query=%24.total_count&label=PRs%20merged&style=for-the-badge&color=a78bfa&labelColor=0d1117" alt="PRs merged" /></a>
+<a href="https://github.com/search?q=is%3Apr%20author%3AHimanshu-singh04%20is%3Aopen&type=pullrequests"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dis%253Apr%2520author%253AHimanshu-singh04%2520is%253Aopen&query=%24.total_count&label=PRs%20open&style=for-the-badge&color=22c55e&labelColor=0d1117" alt="PRs open" /></a>
+<a href="https://github.com/search?q=is%3Aissue%20author%3AHimanshu-singh04&type=pullrequests"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dis%253Aissue%2520author%253AHimanshu-singh04&query=%24.total_count&label=Issues%20opened&style=for-the-badge&color=f59e0b&labelColor=0d1117" alt="Issues opened" /></a>
+<a href="https://github.com/search?q=is%3Apr%20reviewed-by%3AHimanshu-singh04&type=pullrequests"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dis%253Apr%2520reviewed-by%253AHimanshu-singh04&query=%24.total_count&label=PRs%20reviewed&style=for-the-badge&color=f472b6&labelColor=0d1117" alt="PRs reviewed" /></a>
 </p>
 
 <p align="center"><a href="https://github.com/Himanshu-singh04?tab=overview">Contribution activity</a> · <a href="https://github.com/pulls?q=is%3Apr+author%3AHimanshu-singh04+is%3Amerged">Merged pull requests</a></p>
 
-<sub>Live widgets use public GitHub data and may be cached. Private company work is not represented in these totals. Language percentages describe repository code, not proficiency.</sub>
+<sub>Live widgets use public GitHub data and may be cached. Private company work is not represented in these totals. PRs reviewed counts distinct pull requests, not individual review submissions.</sub>
