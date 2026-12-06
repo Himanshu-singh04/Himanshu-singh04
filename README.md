@@ -1,44 +1,34 @@
-<div align="center">
+# Hi, I'm Himanshu Singh
 
-# Hey, I'm Himanshu Singh 👋
+### Software Developer · Full-Stack Development · AI Agents & Automation
 
-### Software Developer · Flutter & Python · Robotics Enthusiast
+I build software that makes complex workflows easier to use—from client-facing applications to AI agents that handle repetitive tasks. My work spans development, testing and integrating software with physical hardware.
 
-I build practical software where **mobile apps, intelligent systems, and hardware** meet.
+[LinkedIn](https://www.linkedin.com/in/himanshu-singh-704a59231/) · [Email](mailto:himanshu.singh.ws@gmail.com)
 
-[![AlgoFET](https://img.shields.io/badge/Software_Developer-@_AlgoFET-00BFA6?style=for-the-badge)](https://algofet.com/)
-[![Location](https://img.shields.io/badge/Bangalore-India-4C8BF5?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/Bangalore)
+## What I work on
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/himanshu-singh-704a59231/)
-[![Email](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:himanshu.singh.ws@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-View-8B5CF6?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1TIZ91a1O1bIcIbO02v68jK2uGcE7cNys/view?usp=sharing)
-[![CodeChef](https://img.shields.io/badge/CodeChef-himanshurpsing-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/himanshurpsing)
+- **Full-stack applications:** Client portals, operational workflows, role-based access and shared business data.
+- **AI agents and automation:** Multi-agent workflows with human approval, code review and task tracking.
+- **Software and hardware integration:** Browser-based diagnostics, device configuration and automated bench testing.
+- **Open source:** Reproducing issues, implementing fixes and reviewing changes against contribution guidelines.
 
-</div>
+## Selected work
 
-## About me
+### Multi-Agent Workflow
+A working automation pipeline for open-source contributions: discover suitable issues, check contribution policies, reproduce and fix issues, review changes, and prepare pull requests. Approval gates control when issue work begins and when PRs are raised. Additional agents generate video scripts and videos, then upload them privately to YouTube.
 
-- 📱 Building cross-platform Flutter apps that communicate with embedded devices over BLE
-- 🤖 Exploring robotics, simulation, computer vision, and applied machine learning
-- 🏆 Finalist at **Kavach 2023**, a national cybersecurity hackathon
-- 🎓 Electronics & Telecommunication Engineering, **VJTI '25**
-- 💬 Ask me about Flutter, Python, data analytics, or turning an idea into a working prototype
+### Browser-Based CAN Diagnostics
+A dashboard that connects directly to hardware through Web Serial, decodes multiple devices on a shared CAN bus and supports firmware updates and configuration readback. Engineers can record telemetry and export per-device CSVs for comparison.
 
-## Toolbox
+### Client Portals & Operational Workflows
+Client-facing applications for product visibility, order and shipment tracking, with role-based access and safeguards for shared data. This work includes migrating operational data from Google Drive to PostgreSQL.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,python,cpp,flask,django,firebase,tensorflow,pytorch,opencv,git,linux&perline=12" alt="Flutter, Dart, Python, C++, Flask, Django, Firebase, TensorFlow, PyTorch, OpenCV, Git and Linux" />
-</p>
+## Tools I use
 
-## GitHub snapshot
+**Languages:** Python, TypeScript, C++  
+**Web & backend:** React, Next.js, FastAPI, PostgreSQL  
+**Development:** Git, GitHub Actions, Docker  
+**Integration:** REST APIs, WebSockets, Web Serial, CAN/DBC
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Himanshu-singh04&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&title_color=00BFA6&icon_color=8B5CF6" alt="Himanshu's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Himanshu-singh04&layout=compact&hide_border=true&theme=transparent&title_color=00BFA6" alt="Himanshu's most used languages" />
-</div>
-
-<div align="center">
-  <sub>Open to building useful products and collaborating on interesting engineering problems.</sub>
-  <br><br>
-  <img src="https://komarev.com/ghpvc/?username=Himanshu-singh04&label=Profile+views&color=00bfa6&style=flat-square" alt="Profile views" />
-</div>
+I enjoy building useful tools, contributing to open source and collaborating on practical engineering problems.
